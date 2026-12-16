@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e92b83">
+<title>ORN CITY — LaLoveDecember</title>
+<style>
+:root{--pink:#ed3d91;--deep:#a90c59;--pale:#fff0f7;--ink:#351426;--orange:#f04b16}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff9fc;color:var(--ink);font-family:Inter,Arial,sans-serif}
+a{color:inherit}.nav{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:26px max(7vw,22px);color:white}
+.logo{font-family:Georgia,serif;font-weight:bold;letter-spacing:3px;font-size:25px}.nav a,.btn{display:inline-block;text-decoration:none;border:0;border-radius:30px;padding:13px 23px;background:linear-gradient(135deg,#ff63b0,#bc075f);color:#fff;font-weight:800;box-shadow:0 8px 24px #9e15503b;cursor:pointer}
+.hero{min-height:690px;padding:145px 20px 65px;text-align:center;color:white;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 75%,#ffb5d8 0,#f68fc4 42%,#ed78b6 100%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#fff7 1px,transparent 1px);background-size:15px 15px;opacity:.22}
+.hero>*{position:relative}.eyebrow{font-family:cursive;font-size:24px}.hero h1{font-family:Georgia,serif;color:var(--orange);font-size:clamp(48px,9vw,92px);line-height:1;margin:0 0 15px;text-shadow:0 3px 0 #fff5}.tagline{font-family:cursive;font-size:28px;margin:0 0 85px}.edition{font-family:cursive;font-size:34px;margin:0}.pinkwhite{font-family:Georgia,serif;font-weight:900;font-style:italic;font-size:clamp(42px,9vw,90px);line-height:.95;text-shadow:3px 5px 0 #a20b5b,0 0 18px white;transform:rotate(-5deg);margin:10px auto 32px;max-width:850px}.hero-meta{font-weight:900;letter-spacing:1px;font-size:20px}.hero .btn{margin-top:22px;background:#fff;color:var(--deep)}
+section{padding:75px max(6vw,22px)}.wrap{max-width:1080px;margin:auto}.kicker{text-transform:uppercase;letter-spacing:3px;color:var(--deep);font-weight:900;font-size:12px}.section-title{font-family:Georgia,serif;font-size:clamp(32px,5vw,48px);margin:10px 0 16px}.intro{text-align:center;background:white}.intro p{max-width:720px;margin:0 auto;line-height:1.8;color:#765568}
+.details{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:35px}.detail{background:var(--pale);border:1px solid #f7c9df;border-radius:18px;padding:22px 14px;text-align:center}.detail b{display:block;font-size:18px;margin:9px 0}.detail span{font-size:13px;color:#805b70}.detail .emoji{font-size:25px}
+.pricing{background:#fff4f9}.price-card{max-width:720px;margin:28px auto 0;background:white;border:1px solid #f4c1d9;border-radius:22px;padding:26px;box-shadow:0 15px 45px #9d1a5010}.price-row{display:flex;justify-content:space-between;gap:15px;padding:17px 0;border-bottom:1px solid #f4dce8}.price-row:last-child{border:0}.price{font-weight:900;color:var(--deep);white-space:nowrap}.chess{margin:32px auto 0;max-width:700px;text-align:center;padding:35px 15px;border-radius:22px;background:linear-gradient(135deg,#f9a8cf,#fce3ef)}.chess .pieces{font-size:65px}.chess strong{display:block;font-family:Georgia,serif;font-size:30px;margin-top:10px}
+.ticketing{background:#fff}.ticket-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.ticket-card,.order-card{border:1px solid #f1c4d9;border-radius:22px;padding:26px;background:white;box-shadow:0 12px 35px #7b174012}.ticket-card h3{margin-top:0}.ticket-price{font-size:32px;font-weight:900;color:var(--deep);margin:12px 0}.ticket-card ul{padding-left:20px;line-height:1.9;color:#765568}.order-card{background:#fff6fa}.field{display:block;margin:14px 0 6px;font-weight:700;font-size:14px}input,select{width:100%;padding:13px 14px;border:1px solid #e8bfd2;border-radius:11px;font:inherit;background:white}.qty{display:flex;gap:10px;align-items:center;margin:12px 0}.qty input{max-width:90px}.total{display:flex;justify-content:space-between;font-size:20px;font-weight:900;margin:20px 0}.notice{font-size:12px;line-height:1.6;color:#795a6b}.btn.full{width:100%;text-align:center}.btn.secondary{background:#2caa73;box-shadow:none}.salon{margin-top:25px;background:#fff0f7;border-radius:20px;padding:25px}.salon .btn{margin-top:12px}
+footer{background:#351426;color:white;padding:35px 20px;text-align:center}footer small{opacity:.75}
+#ticketResult{display:none;margin-top:18px;padding:16px;border-radius:14px;background:#e9fff3;color:#145b3b;overflow-wrap:anywhere}
+@media(max-width:750px){.hero{min-height:610px;padding-top:135px}.tagline{margin-bottom:70px}.details{grid-template-columns:repeat(2,1fr)}.ticket-layout{grid-template-columns:1fr}section{padding-top:55px;padding-bottom:55px}.nav{padding:20px}.logo{font-size:20px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="logo">ORN CITY</div><a href="#billetterie">♧ &nbsp; Billetterie</a></header>
+<main>
+<section class="hero">
+  <p class="eyebrow">Présente</p>
+  <h1>LaLoveDecember</h1>
+  <p class="tagline">In new vibes again</p>
+  <p class="edition">Édition</p>
+  <div class="pinkwhite">PINK &amp;<br>WHITE</div>
+  <div class="hero-meta">SAMEDI 19 DÉCEMBRE · 20H</div>
+  <div><a class="btn" href="#billetterie">Prendre mon billet · 200 FCFA</a></div>
+</section>
+<section class="intro">
+ <div class="wrap">
+  <div class="kicker">La grande nuit</div><h2 class="section-title">Le 19 décembre, le rose règne.</h2>
+  <p>LaLoveDecember revient avec de nouvelles vibes. Sors ton plus bel ensemble rose ou blanc, ramène ta team : la dernière grande nuit de l'année se joue ici.</p>
+  <div class="details">
+   <div class="detail"><div class="emoji">📅</div><b>Samedi 19 décembre</b><span>Ouverture des portes à 20h</span></div>
+   <div class="detail"><div class="emoji">📍</div><b>Stade Omnisport</b><span>Lomé, Togo</span></div>
+   <div class="detail"><div class="emoji">🎟️</div><b>200 FCFA</b><span>Entrée simple</span></div>
+   <div class="detail"><div class="emoji">🌸</div><b>Pink &amp; White</b><span>Du rose, du blanc, rien d'autre</span></div>
+  </div>
+ </div>
+</section>
+<section class="pricing">
+ <div class="wrap">
+  <div class="kicker">Plus tôt, moins cher</div><h2 class="section-title">Les tarifs</h2>
+  <p>Le prix monte à chaque palier — chaque billet est facturé au tarif du jour de l'achat.</p>
+  <div class="price-card">
+   <div class="price-row"><span><b>Entrée simple</b><br><small>Billet individuel</small></span><span class="price">200 FCFA</span></div>
+   <div class="price-row"><span><b>Palier 2</b><br><small>6 décembre → 19 décembre · Entrée simple</small></span><span class="price">200 FCFA</span></div>
+  </div>
+  <div class="chess"><div class="pieces">♔　♛</div><strong>Échec et mat.</strong><p>Le 19 décembre, le rose règne.</p></div>
+ </div>
+</section>
+<section id="billetterie" class="ticketing">
+ <div class="wrap">
+  <div class="kicker">Billetterie</div><h2 class="section-title">Prends ta place</h2>
+  <p>Paiement Mobile Money ou carte à connecter pour les ventes réelles.</p>
+  <div class="ticket-layout">
+   <div>
+    <div class="ticket-card">
+     <h3>Entrée Pink &amp; White</h3><p>Une nuit tout en rose et blanc au Stade Omnisport.</p>
+     <div class="ticket-price">200 FCFA</div>
+     <ul><li>Accès à la soirée</li><li>Samedi 19 décembre · dès 20h</li><li>Stade Omnisport, Lomé</li><li>Dress code : pink &amp; white</li></ul>
+    </div>
+    <div class="salon">
+     <div class="kicker">Expérience premium</div><h3>Salon Pink &amp; White</h3>
+     <p>Votre salon réservé, table et service pour vivre la soirée entre amis.</p>
+     <div class="ticket-price">500 FCFA</div>
+     <ul><li>Salon privatif réservé</li><li>Table &amp; service dédiés</li><li>Accueil prioritaire</li></ul>
+     <a class="btn secondary" href="https://wa.me/22879491085?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20le%20Salon%20Pink%20%26%20White%20pour%20LaLoveDecember.%20Pouvez-vous%20me%20communiquer%20les%20conditions%20et%20la%20disponibilit%C3%A9%20%3F" target="_blank" rel="noopener">Réserver sur WhatsApp</a>
+    </div>
+   </div>
+   <div class="order-card">
+    <h3>Votre commande</h3><p>Choisissez le nombre d'entrées.</p>
+    <label class="field" for="quantity">Nombre de billets</label>
+    <div class="qty"><input id="quantity" type="number" min="1" max="20" value="1"></div>
+    <label class="field" for="fullname">Nom complet</label><input id="fullname" autocomplete="name" placeholder="Votre nom">
+    <label class="field" for="phone">Téléphone WhatsApp</label><input id="phone" type="tel" autocomplete="tel" placeholder="+228 ...">
+    <label class="field" for="email">Adresse email</label><input id="email" type="email" autocomplete="email" placeholder="vous@exemple.com">
+    <div class="total"><span>Total</span><span id="total">200 FCFA</span></div>
+    <button class="btn full" id="payBtn">Continuer</button>
+    <p class="notice">Cette maquette ne prélève aucun paiement et ne délivre pas encore de billet officiel. Pour vendre réellement, il faut connecter un prestataire de paiement et un service sécurisé de génération/envoi des billets QR.</p>
+    <div id="ticketResult" role="status"></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="logo">ORN CITY</div><p>LaLoveDecember · Samedi 19 décembre — Lomé.</p><small>In new vibes again.</small></footer>
+<script>
+const qty=document.getElementById('quantity'), total=document.getElementById('total');
+function money(n){return new Intl.NumberFormat('fr-FR').format(n)+' FCFA'}
+function update(){let q=Math.max(1,Math.min(20,parseInt(qty.value||'1',10)));qty.value=q;total.textContent=money(q*200)}
+qty.addEventListener('input',update);update();
+document.getElementById('payBtn').addEventListener('click',()=>{
+ const name=document.getElementById('fullname').value.trim(), phone=document.getElementById('phone').value.trim(), email=document.getElementById('email').value.trim();
+ const result=document.getElementById('ticketResult');
+ if(!name||!phone||!email){result.style.display='block';result.textContent='Veuillez renseigner votre nom, votre numéro WhatsApp et votre email.';return}
+ result.style.display='block';
+ result.textContent='Merci '+name+' ! Votre demande de '+qty.value+' billet(s), soit '+total.textContent+', est prête. La billetterie doit encore être reliée à un paiement sécurisé avant toute confirmation officielle.';
+});
+</script>
+</body></html>
